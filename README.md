@@ -1,1 +1,2 @@
 # singlepage
+my info
